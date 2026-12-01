@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Unlocked-broswer-for-MuseAi&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Unlocked-broswer-for-MuseAi banner" />
+# Unlocked-broswer-for-MuseAi
+> Authorization-first browser automation skeleton for testing sites you own, with Playwright Chromium and HTTP fetching.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 # Unblocked Browser
 
 A small, authorization-first browser automation skeleton for testing websites you own or are explicitly permitted to assess. It now includes a real Playwright Chromium engine alongside the lightweight HTTP fetcher.
