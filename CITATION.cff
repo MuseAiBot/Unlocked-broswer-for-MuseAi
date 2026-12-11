@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: Unlocked-broswer-for-MuseAi
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Authorization-first browser automation skeleton for testing sites you own, with Playwright Chromium and HTTP fetching."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Unlocked-broswer-for-MuseAi"
+url: "https://museaibot.github.io/Unlocked-broswer-for-MuseAi/"
+license: MIT
+keywords:
+  - automation
+  - browser
+  - museai
+  - playwright
+  - testing
+  - museaiagent
+  - museaiagentic
+  - museaiagents
