@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Unlocked-broswer-for-MuseAi&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Unlocked-broswer-for-MuseAi banner" />
+
 # Unlocked-broswer-for-MuseAi
 ![Unblocked Browser hero banner](assets/hero.svg)
 
